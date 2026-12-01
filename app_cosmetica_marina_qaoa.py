@@ -169,5 +169,5 @@ with col_c1:
         st.toast("¡Gracias por tu valoración! Seguimos impulsando la biotecnología marina sostenible.")
 with col_c2:
     st.markdown("¿Deseas validar este formulador en hardware cuántico real de **IBM Quantum** o adaptarlo a tu laboratorio?")
-    st.markdown("📩 **Correo directo:** [nhemesysgonzalez@gmail.com](mailto:nhemesysgonzalez@gmail.com) | 💬 **[Comentarios en GitHub](https://github.com /nhemesysgonzalez-stack/formulador-cosmetica-marina-qaoa/issues)**")
+    st.markdown("📩 **Correo directo:** [nhemesysgonzalez@gmail.com](mailto:nhemesysgonzalez@gmail.com) | 💬 **[Comentarios en GitHub](https://github.com/nhemesysgonzalez-stack/formulador-cosmetica-marina-qaoa/issues)**")
   
